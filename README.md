@@ -1,16 +1,24 @@
-## Hi there 👋
+# Jessica Benitez
 
-<!--
-**jessicaaamango/jessicaaamango** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist and AI/ML Engineer building LLM products. MS Data Science candidate at Loyola University Maryland, BS Computer Science from Bowie State University. Based in Washington, DC.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LLM applications: provider APIs, agent tool use, prompt engineering, and structured outputs
+- LLM evaluation: evaluation datasets, scoring rubrics, tracing, and observability
+- Production Python services, deployed and owned end to end
+- Data work in SQL and Python: cleaning, validation, dashboards, and analysis
+
+## Background
+
+- CTO building LLM product platforms
+- Data Science and Software Engineering Intern, Peraton at NASA Goddard
+- Software Engineering Intern, Juxtopia, where I built an LLM application for analyzing transcripts
+
+## Tools
+
+Python, SQL, R, JavaScript, React, Node, Flask, TensorFlow, PyTorch, scikit-learn, Pandas, Power BI, Docker, Git
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/jessica-benitez-262270201/)
